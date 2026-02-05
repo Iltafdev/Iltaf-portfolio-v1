@@ -1,0 +1,113 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.main{
+    width: 100%;
+    background: url(assets/1.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    position: relative;
+}
+nav{
+    width: 100%;
+    padding: 1rem 5%;
+    background: dodgerblue;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    margin-bottom: 2rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.logo{
+    font-size: 1.8 rem;
+    font-weight: 700;
+    color: #000000f8;
+    letter-spacing: 1rem;
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links li a{
+    position: relative;
+    font-size: 1.05rem;
+    font-weight: 500;
+    text-decoration: none;
+    color: #e2e8f0;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover{
+    color: rgb(14, 56, 98);
+    text-shadow: 0 0 10px dodgerblue;
+}
+
+
+
+
+.info{
+    margin-left: 7%;
+    margin-top: 6%;
+    float: left;
+}
+
+.info h1{
+    color: dodgerblue;
+}
+
+.info h3{
+    font-size: 18px;
+    letter-spacing: 1px;
+    line-height: 24px;
+}
+
+.info span{
+    color: dodgerblue;
+}
+
+.info a{
+    color: #fff;
+    background: dodgerblue;
+    margin: 12px 0;
+    padding: 9px 18px;
+    border-radius: 6px;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.info a:hover{
+    background: rgba(5, 52, 98, 0.837);
+}
+
+.image{
+    width: 30%;
+    height: 60%;
+    position: absolute;
+    right: 100px;
+    bottom: 0;
+}
+
+.image img{
+    position: absolute;
+    height: 140%;
+    left: 40%;
+    transform: translate(-50%);
+    bottom: 0;
+    float: right;
+}
+
+image:hover .boy{
+    left: 55%;
+}
+
+
